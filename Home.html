@@ -7,42 +7,38 @@
 
     <link rel="icon" type="image/png" href="images/vacation.png">
     <link rel="stylesheet" href="Home.css">
+    <script src="script.js" defer></script>
 </head>
 <body>
     <header id="top">
         <h1>Vacation Network - Home Page</h1>
-        <p>Welcome to the Vacation Network, where we show you four of the most popular vacation spots!</p>
+        <p><p>Welcome to the Vacation Network, where we showcase popular vacation destinations around the world!</p></p>
     </header>
 
-    <div class="Destinations-Container">
+    <section class="Filter-Section">
+        <h2>Filter Destinations</h2>
+        <div class="Filter-Buttons">
 
-        <section class="Destinations-Card">
-            <a href="Cancún.html">
-                <img src="images/Cancun.jpg" alt="Cancún, Mexico">
-                <h2>Cancún</h2>
-            </a>
-        </section>
+            <button class="Filter-Button active" data-filter="all">
+                All
+            </button>
 
-        <section class="Destinations-Card">
-            <a href="Paris.html">
-                <img src="images/Paris.jpg" alt="Paris, France">
-                <h2>Paris</h2>
-            </a>
-        </section>
+            <button class="Filter-Button" data-filter="North America">
+                North America
+            </button>
 
-        <section class="Destinations-Card">
-            <a href="Rome.html">
-                <img src="images/Rome.jpg" alt="Rome, Italy">
-                <h2>Rome</h2>
-            </a>
-        </section>
+            <button class="Filter-Button" data-filter="Europe">
+                Europe
+            </button>
 
-        <section class="Destinations-Card">
-            <a href="Tokyo.html">
-                <img src="images/Tokyo.jpg" alt="Tokyo, Japan">
-                <h2>Tokyo</h2>
-            </a>
-        </section>
+            <button class="Filter-Button" data-filter="Asia">
+                Asia
+            </button>
+
+        </div>
+    </section>
+
+    <div class="Destinations-Container" id="Destinations-Container">
 
     </div>
 

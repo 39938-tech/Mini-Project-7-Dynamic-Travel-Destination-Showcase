@@ -106,3 +106,44 @@ footer a:hover {
         grid-template-columns: 1fr;
     }
 }
+
+.Filter-Section {
+    text-align: center;
+    margin: 30px auto 10px;
+    padding: 10px;
+}
+
+.Filter-Section h2 {
+    color: #123047;
+    margin-bottom: 15px;
+}
+
+.Filter-Buttons {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.Filter-Button {
+    background-color: #007C91;
+    color: #FFFFFF;
+    border: 2px solid #007C91;
+    border-radius: 25px;
+    padding: 10px 20px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.Filter-Button:hover {
+    background-color: #FFB703;
+    color: #123047;
+    border-color: #FFB703;
+}
+
+.Filter-Button.active {
+    background-color: #123047;
+    color: #FFFFFF;
+    border-color: #123047;
+}
