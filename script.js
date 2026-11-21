@@ -1,6 +1,34 @@
 const destinations = [
 
     {
+        name: "Amsterdam",
+        region: "Europe",
+        image: "images/Amsterdam.png",
+        page: "Amsterdam.html"
+    },
+
+    {
+        name: "Bali",
+        region: "Asia",
+        image: "images/Bali.png",
+        page: "Bali.html"
+    },
+
+    {
+        name: "Barcelona",
+        region: "Europe",
+        image: "images/Barcelona.png",
+        page: "Barcelona.html"
+    },
+
+    {
+        name: "Cairo",
+        region: "Africa",
+        image: "images/Cairo.png",
+        page: "Cairo.html"
+    },
+
+    {
         name: "Cancún",
         region: "North America",
         image: "images/Cancun.jpg",
@@ -8,24 +36,17 @@ const destinations = [
     },
 
     {
-        name: "Paris",
-        region: "Europe",
-        image: "images/Paris.jpg",
-        page: "Paris.html"
+        name: "Cape Town",
+        region: "Africa",
+        image: "images/CapeTown.png",
+        page: "CapeTown.html"
     },
 
     {
-        name: "Rome",
-        region: "Europe",
-        image: "images/Rome.jpg",
-        page: "Rome.html"
-    },
-
-    {
-        name: "Tokyo",
+        name: "Dubai",
         region: "Asia",
-        image: "images/Tokyo.jpg",
-        page: "Tokyo.html"
+        image: "images/Dubai.png",
+        page: "Dubai.html"
     },
 
     {
@@ -40,6 +61,55 @@ const destinations = [
         region: "North America",
         image: "images/NewYork.png",
         page: "NewYork.html"
+    },
+
+    {
+        name: "Paris",
+        region: "Europe",
+        image: "images/Paris.jpg",
+        page: "Paris.html"
+    },
+
+    {
+        name: "Rio de Janeiro",
+        region: "South America",
+        image: "images/RiodeJaneiro.png",
+        page: "RiodeJaneiro.html"
+    },
+
+    {
+        name: "Rome",
+        region: "Europe",
+        image: "images/Rome.jpg",
+        page: "Rome.html"
+    },
+
+    {
+        name: "Santorini",
+        region: "Europe",
+        image: "images/Santorini.png",
+        page: "Santorini.html"
+    },
+
+    {
+        name: "The Swiss Alps",
+        region: "Europe",
+        image: "images/SwissAlps.png",
+        page: "SwissAlps.html"
+    },
+
+    {
+        name: "Sydney",
+        region: "Oceania",
+        image: "images/Sydney.png",
+        page: "Sydney.html"
+    },
+
+    {
+        name: "Tokyo",
+        region: "Asia",
+        image: "images/Tokyo.jpg",
+        page: "Tokyo.html"
     }
 
 ];
