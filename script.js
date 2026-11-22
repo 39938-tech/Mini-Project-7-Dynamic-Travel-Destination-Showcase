@@ -114,6 +114,7 @@ const destinations = [
 
 ];
 
+
 const destinationContainer = document.getElementById(
     "Destinations-Container"
 );
@@ -122,9 +123,26 @@ const filterButtons = document.querySelectorAll(
     ".Filter-Button"
 );
 
+const searchInput = document.getElementById(
+    "Destination-Search"
+);
+
+let selectedFilter = "all";
+
 function displayDestinations(destinationList) {
 
     destinationContainer.innerHTML = "";
+
+    if (destinationList.length === 0) {
+
+        destinationContainer.innerHTML = `
+            <p class="No-Results">
+                No destinations found. Try another search!
+            </p>
+        `;
+
+        return;
+    }
 
     destinationList.forEach(destination => {
 
@@ -145,28 +163,48 @@ function displayDestinations(destinationList) {
 
 }
 
-displayDestinations(destinations);
+function updateDestinations() {
+
+    const searchTerm = searchInput.value.toLowerCase().trim();
+
+    const filteredDestinations = destinations.filter(destination => {
+
+        const matchesRegion =
+            selectedFilter === "all" ||
+            destination.region === selectedFilter;
+
+        const matchesSearch =
+            destination.name.toLowerCase().includes(searchTerm);
+
+        return matchesRegion && matchesSearch;
+
+    });
+
+    displayDestinations(filteredDestinations);
+
+}
+
+updateDestinations();
+
+searchInput.addEventListener("input", function() {
+
+    updateDestinations();
+
+});
 
 filterButtons.forEach(button => {
 
     button.addEventListener("click", function() {
 
-        const selectedFilter = this.dataset.filter;
-
-        const filteredDestinations = destinations.filter(destination => {
-
-            return selectedFilter === "all" ||
-                   destination.region === selectedFilter;
-
-        });
-
-        displayDestinations(filteredDestinations);
+        selectedFilter = this.dataset.filter;
 
         filterButtons.forEach(btn => {
             btn.classList.remove("active");
         });
 
         this.classList.add("active");
+
+        updateDestinations();
 
     });
 

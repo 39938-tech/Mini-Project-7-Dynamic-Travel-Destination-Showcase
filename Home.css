@@ -147,3 +147,41 @@ footer a:hover {
     color: #FFFFFF;
     border-color: #123047;
 }
+
+.Search-Section {
+    text-align: center;
+    margin: 25px auto;
+    padding: 10px;
+}
+
+.Search-Section h2 {
+    color: #123047;
+    margin-bottom: 15px;
+}
+
+#Destination-Search {
+    width: 80%;
+    max-width: 450px;
+    box-sizing: border-box;
+    padding: 13px 18px;
+    font-size: 16px;
+    border: 2px solid #007C91;
+    border-radius: 25px;
+    outline: none;
+    background-color: #FFFFFF;
+    color: #123047;
+    transition: 0.3s ease;
+}
+
+#Destination-Search:focus {
+    border-color: #FFB703;
+    box-shadow: 0 0 6px rgba(0, 124, 145, 0.4);
+}
+
+.No-Results {
+    grid-column: 1 / -1;
+    text-align: center;
+    font-size: 18px;
+    color: #123047;
+    padding: 30px;
+}
